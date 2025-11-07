@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solo Store - اكسسوارات</title>
+    <style>
+        :root{--bg:#f5e9dd;--card:#ffffff;--accent:#000000}
+        *{box-sizing:border-box}
+        body{font-family:system-ui,Arial,Helvetica,sans-serif;margin:0;background:var(--bg);color:#111}
+        .wrap{max-width:900px;margin:18px auto;padding:12px}
+        header{background:transparent;color:var(--accent);padding:8px 0;text-align:center;font-size:20px;font-weight:700}
+        .hero{padding:12px 8px;text-align:center;background:transparent}
+        .hero h2{margin:6px 0;font-size:18px}
+        .products{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:10px}
+        .product{background:var(--card);padding:10px;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,0.06);text-align:center;display:flex;flex-direction:column;gap:8px}
+        .product img{width:100%;height:140px;object-fit:cover;border-radius:8px;display:block}
+        .product h3{font-size:14px;margin:0}
+        .product p{font-size:12px;margin:0;color:#555}
+        footer{padding:10px;text-align:center;font-size:12px;color:#666;margin-top:14px}
+        @media(min-width:800px){.wrap{padding:16px}}
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header>Solo Store</header>
+
+        <section class="hero">
+            <h2>اكسسوارات بأناقة بسيطة</h2>
+            <p style="font-size:12px;margin:6px 0;color:#666">تصميم نظيف، صور مضغوطة، تجربة سريعة</p>
+        </section>
+
+        <section class="products">
+            <article class="product">
+                <img src="https://via.placeholder.com/400x300" alt="سلسلة" loading="lazy"/>
+                <h3>سلسلة رقيقة</h3>
+                <p>خامة ممتازة ومناسبة لكل يوم.</p>
+            </article>
+
+            <article class="product">
+                <img src="https://via.placeholder.com/400x300" alt="خاتم" loading="lazy"/>
+                <h3>خاتم استيل</h3>
+                <p>متين ومظهر أنيق.</p>
+            </article>
+
+            <article class="product">
+                <img src="https://via.placeholder.com/400x300" alt="اسوارة" loading="lazy"/>
+                <h3>اسوارة جلد</h3>
+                <p>تصميم مبسّط وعملي.</p>
+            </article>
+        </section>
+
+        <footer>© 2025 Solo Store</footer>
+    </div>
+</body>
+</html>
